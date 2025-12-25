@@ -1,0 +1,12 @@
+C:\Users\97506\source\repos\BetterAirCombat\BetterAirCombat\obj\Debug\BetterAirCombat.csproj.AssemblyReference.cache
+C:\Users\97506\source\repos\BetterAirCombat\BetterAirCombat\obj\Debug\BetterAirCombat.csproj.CoreCompileInputs.cache
+C:\Users\97506\source\repos\BetterAirCombat\BetterAirCombat\bin\Debug\BetterAirCombat.dll
+C:\Users\97506\source\repos\BetterAirCombat\BetterAirCombat\bin\Debug\BetterAirCombat.pdb
+C:\Users\97506\source\repos\BetterAirCombat\BetterAirCombat\obj\Debug\BetterAirCombat.dll
+C:\Users\97506\source\repos\BetterAirCombat\BetterAirCombat\obj\Debug\BetterAirCombat.pdb
+C:\Program Files (x86)\Steam\steamapps\common\Sea Power\Sea Power_Data\StreamingAssets\modTesting\BetterAirCombat.dll
+C:\Program Files (x86)\Steam\steamapps\common\Sea Power\Sea Power_Data\StreamingAssets\modTesting\BetterAirCombat.pdb
+C:\Program Files (x86)\Steam\steamapps\workshop\content\1286220\3606134711\modTesting\BetterAirCombat.dll
+C:\Program Files (x86)\Steam\steamapps\workshop\content\1286220\3606134711\modTesting\BetterAirCombat.pdb
+C:\Program Files (x86)\Steam\steamapps\workshop\content\1286220\3617385185\BetterAirCombat.dll
+C:\Program Files (x86)\Steam\steamapps\workshop\content\1286220\3617385185\BetterAirCombat.pdb
